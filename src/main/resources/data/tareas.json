@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Diseñar BD",
+    "descripcion": "Crear tablas iniciales",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Crear API",
+    "descripcion": "Programar controladores",
+    "estado": "EN_PROGRESO",
+    "prioridad": "MEDIA",
+    "proyectoId": 2
+  }
+]

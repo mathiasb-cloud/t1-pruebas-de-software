@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Sistema de Tareas",
+    "descripcion": "Proyecto para gestionar tareas",
+    "fechaInicio": "2024-01-10",
+    "fechaFin": "2024-06-15",
+    "usuarioId": 1
+  },
+  {
+    "nombre": "Plataforma Web",
+    "descripcion": "Sistema web de gestión",
+    "fechaInicio": "2024-02-01",
+    "fechaFin": "2024-12-15",
+    "usuarioId": 2
+  }
+]
